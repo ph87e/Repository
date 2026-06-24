@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fotografia de Partos | Jessica Neves</title>
+    <meta name="description" content="Fotógrafa de partos com mais de 15 anos de experiência, mãe e presente nos momentos mais especiais da vida." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Jessica Neves</a>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-card">
+          <div class="hero-visual">
+            <div class="image-frame">
+              <img id="heroImage" src="hero-image.jpg" alt="Jessica Neves, fotógrafa de partos" />
+            </div>
+            <div class="floating-badge">
+              <span>+15 anos</span>
+              <strong>de experiência</strong>
+            </div>
+          </div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">Fotografia de partos</p>
+            <h1>Preservando a beleza do nascimento com sensibilidade, presença e carinho.</h1>
+            <p>Sou Jessica Neves, fotógrafa e mãe, com mais de 15 anos de experiência registrando os momentos mais íntimos e transformadores da vida.</p>
+            <div class="actions">
+              <a class="btn primary" href="#contato">Agendar uma conversa</a>
+              <a class="btn secondary" href="#portfolio">Ver portfólio</a>
+            </div>
+            <ul class="hero-list">
+              <li>Atendimento acolhedor e humanizado</li>
+              <li>Registro emocional e delicado</li>
+              <li>Presença profissional em cada momento</li>
+              <li>Atendo em Goiás e na região de Goiânia</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="about reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Sobre</p>
+          <h2>Uma fotógrafa que entende a força e a delicadeza desse instante.</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>15+ anos</h3>
+            <p>de experiência em fotografia emocional, parto e vida familiar.</p>
+          </article>
+          <article>
+            <h3>Presença acolhedora</h3>
+            <p>um olhar humano, delicado e seguro para cada momento.</p>
+          </article>
+          <article>
+            <h3>Mãe</h3>
+            <p>entendo a força, o medo e a beleza desse momento único.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Portfólio</p>
+          <h2>Memórias que contam a história do amor que chegou.</h2>
+        </div>
+
+        <div class="gallery-shell">
+          <div class="gallery-main">
+            <img id="galleryMain" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80" alt="Momento de acolhimento e carinho" />
+          </div>
+          <div class="gallery-panel">
+            <div class="gallery-copy">
+              <h3 id="galleryTitle">Momento de acolhimento</h3>
+              <p id="galleryInfo">Registro delicado e íntimo, com presença e sensibilidade em cada detalhe.</p>
+            </div>
+            <div class="gallery-thumbs">
+              <button class="thumb is-active" data-image="portfolio-1.jpg" data-title="Momento acolhedor" data-info="Imagem atualizada para refletir o cuidado e a delicadeza do registro.">
+                <span>01</span>
+                <strong>Momento acolhedor</strong>
+              </button>
+              <button class="thumb" data-image="portfolio-2.jpg" data-title="Primeiros dias" data-info="A ternura do primeiro encontro entre mãe, bebê e família.">
+                <span>02</span>
+                <strong>Primeiros dias</strong>
+              </button>
+              <button class="thumb" data-image="portfolio-3.jpg" data-title="Família unida" data-info="A beleza dos laços e da conexão em um registro acolhedor.">
+                <span>03</span>
+                <strong>Família</strong>
+              </button>
+              <button class="thumb" data-image="portfolio-4.jpg" data-title="Ternura pura" data-info="Capturando a delicadeza e a emoção de cada instante especial.">
+                <span>04</span>
+                <strong>Ternura</strong>
+              </button>
+              <button class="thumb" data-image="portfolio-5.jpg" data-title="Momento especial" data-info="Uma imagem acolhedora que transmite carinho, presença e emoção.">
+                <span>05</span>
+                <strong>Momento especial</strong>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="contact reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos registrar esse momento com carinho e profissionalismo.</h2>
+        </div>
+        <div class="contact-card">
+          <form id="contactForm" class="contact-form">
+            <input type="text" name="name" placeholder="Seu nome" required />
+            <input type="email" name="email" placeholder="Seu e-mail" required />
+            <textarea name="message" rows="5" placeholder="Conte-me um pouco sobre o seu momento." required></textarea>
+            <button class="btn primary" type="submit">Enviar mensagem</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+          <div class="contact-info">
+            <h3>Disponibilidade</h3>
+            <p>Atendo com atenção e calma, sempre respeitando o tempo e a energia do momento.</p>
+            <ul class="contact-details">
+              <li><strong>Telefone:</strong> <a href="tel:+55629982445559">+55 62 99824-45559</a></li>
+              <li><strong>E-mail:</strong> <a href="mailto:jessicantav70@gmail.com">jessicantav70@gmail.com</a></li>
+              <li><strong>Atendimento:</strong> Goiás e região de Goiânia</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
